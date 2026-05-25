@@ -1,0 +1,14 @@
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\ЛАБРАБ3.exe
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\ЛАБРАБ3.deps.json
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\ЛАБРАБ3.runtimeconfig.json
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\ЛАБРАБ3.dll
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\ЛАБРАБ3.pdb
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ЛАБРАБ3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ЛАБРАБ3.AssemblyInfoInputs.cache
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ЛАБРАБ3.AssemblyInfo.cs
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ЛАБРАБ3.csproj.CoreCompileInputs.cache
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ЛАБРАБ3.dll
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\refint\ЛАБРАБ3.dll
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ЛАБРАБ3.pdb
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ЛАБРАБ3.genruntimeconfig.cache
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ref\ЛАБРАБ3.dll

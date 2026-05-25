@@ -1,0 +1,28 @@
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/bin/Debug/net8.0/Лаба 3 Лиана
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/bin/Debug/net8.0/Лаба 3 Лиана.deps.json
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/bin/Debug/net8.0/Лаба 3 Лиана.runtimeconfig.json
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/bin/Debug/net8.0/Лаба 3 Лиана.dll
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/bin/Debug/net8.0/Лаба 3 Лиана.pdb
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/Лаба 3 Лиана.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/Лаба 3 Лиана.AssemblyInfoInputs.cache
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/Лаба 3 Лиана.AssemblyInfo.cs
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/Лаба 3 Лиана.csproj.CoreCompileInputs.cache
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/Лаба 3 Лиана.dll
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/refint/Лаба 3 Лиана.dll
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/Лаба 3 Лиана.pdb
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/Лаба 3 Лиана.genruntimeconfig.cache
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 3 Лиана/obj/Debug/net8.0/ref/Лаба 3 Лиана.dll
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\Лаба 3 Лиана.exe
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\Лаба 3 Лиана.deps.json
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\Лаба 3 Лиана.runtimeconfig.json
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\Лаба 3 Лиана.dll
+C:\Users\User\proga\Лаба 3 Лиана\bin\Debug\net8.0\Лаба 3 Лиана.pdb
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\Лаба 3 Лиана.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\Лаба 3 Лиана.AssemblyInfoInputs.cache
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\Лаба 3 Лиана.AssemblyInfo.cs
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\Лаба 3 Лиана.csproj.CoreCompileInputs.cache
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\Лаба 3 Лиана.dll
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\refint\Лаба 3 Лиана.dll
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\Лаба 3 Лиана.pdb
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\Лаба 3 Лиана.genruntimeconfig.cache
+C:\Users\User\proga\Лаба 3 Лиана\obj\Debug\net8.0\ref\Лаба 3 Лиана.dll
